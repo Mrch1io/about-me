@@ -1,6 +1,12 @@
-Hi, I'm Zicheng. I come from a business background and am teaching myself computer science. I build tools I want to use and test ideas I'm curious about.
+Hi, I'm Zicheng. I come from a business background and am teaching myself computer science. I build tools for people that technology tends to leave out, and I test ideas until I can trust them.
 
-Here's how I've put that learning into practice. The links lead to implementation details, tests, and experiment results.
+Three results I would point to first:
+
+- **A learning-rate confound in a published comparison.** In a small-scale variant of Low-Rank Attention Residuals, lowering only the full-dimensional query learning rate to ¼ removed about 86% of the low-dimensional routing advantage, with the same sign on all 6 paired seeds. [Study](https://github.com/Mrch1io/attnres-query-lr#what-i-found)
+- **A data fix that flipped my own primary result.** After I corrected blank lines in 78 public example inputs, ExecExit's pre-registered stopping rule went from nominally passing its non-inferiority test to failing it, and the failed result is the one I report. [Two turning points](https://github.com/Mrch1io/execexit#two-moments-that-changed-my-conclusions)
+- **A feature dropped after a preregistered test.** Flagging likely mistranslations by disagreement between translation systems looked promising in a pilot, but on a previously unused work it ranked errors worse than chance (AUROC 0.34), so I left it out of the manga reader. [Experiment](https://github.com/Mrch1io/learn-english-with-manga#3-can-likely-mistranslated-bubbles-be-flagged-in-advance)
+
+Here's how I've put what I studied into practice. The links lead to implementation details, tests, and experiment results.
 
 | What I studied | How I used it |
 | --- | --- |
@@ -21,3 +27,41 @@ A few projects you can explore:
 - **ExecExit** investigates whether executing intermediate code drafts can help a reasoning model decide when to stop. [Project](https://github.com/Mrch1io/execexit)
 - **Attention Residuals study** examines how query learning rate affects the comparison between full-dimensional and low-dimensional routing. [Project](https://github.com/Mrch1io/attnres-query-lr)
 
+Here are the courses behind this work, from my university and from studying online.
+
+**Mathematics**
+
+| Course | Where and when | What it covered |
+| --- | --- | --- |
+| Advanced Mathematics for Liberal Arts (1) and (2) | Shanghai Ocean University, Fall 2022 and Spring 2023 · 90 and 94/100 | Limits, derivatives, the mean value theorems, integration, and an introduction to differential equations |
+| 18.01 Single Variable Calculus and 18.02 Multivariable Calculus | MIT OpenCourseWare, 2022–23 | Taylor series, partial derivatives and gradients, Lagrange multipliers, multiple integrals, and Green's, Stokes' and the divergence theorems |
+| Mathematics for Machine Learning: Multivariate Calculus | Imperial College London, Coursera | Jacobians and Hessians, the multivariate chain rule and backpropagation, Newton-Raphson, gradient descent |
+| 18.03 Differential Equations | MIT OpenCourseWare, 2022–23 | First- and second-order equations, resonance, Fourier series, the Laplace transform, and linear systems |
+| Linear Algebra B | Shanghai Ocean University, Fall 2023 · 88/100 | Determinants, inverses and rank, linear systems, eigenvalues and diagonalization |
+| 18.06 Linear Algebra and 18.065 Matrix Methods | MIT OpenCourseWare, 2022–23 | The four fundamental subspaces, projections and least squares, eigendecomposition, the SVD and low-rank approximation, matrix derivatives |
+| Mathematics for Machine Learning: Linear Algebra and PCA | Imperial College London, Coursera | Change of basis, eigenvectors, orthogonal projections, and the derivation of PCA |
+| Probability Theory and Statistics | Shanghai Ocean University, Fall 2023 and Fall 2024 · 98 and 91/100 | Bayes' formula, distributions, expectation and variance, the limit theorems, estimation, hypothesis tests and regression |
+| BEA140 Data Analysis for Business | University of Tasmania, 2024 · 97/100, High Distinction | Financial mathematics and business statistics, done in MATLAB |
+| 6.041 Probabilistic Systems Analysis | MIT OpenCourseWare, 2023–24 | Conditioning and Bayes' rule, joint and conditional distributions, Bernoulli and Poisson processes, Markov chains, inference |
+| 18.650 Statistics for Applications | MIT OpenCourseWare, 2024–25 | Maximum likelihood, the method of moments, hypothesis and goodness-of-fit tests, Bayesian statistics, linear regression and GLMs |
+| Introduction to Discrete Mathematics for Computer Science | UC San Diego and HSE University, Coursera | Counting and graph theory, including spanning trees and matchings |
+
+**Computer science**
+
+| Course | Where and when | What it covered |
+| --- | --- | --- |
+| CS50x | Harvard, 2026 | Ten problem sets and a final project, from memory management in C to hash tables, tries, and SQL transactions and indexes |
+| Python for Everybody | University of Michigan, Coursera, 2025 | Python data structures, classes and inheritance, and SQL with SQLite |
+| Algorithms Specialization | Stanford, Coursera, 2026 | Heaps, balanced search trees, hashing and Bloom filters, graph search, union-find, dynamic programming |
+| 15-213 Introduction to Computer Systems | CMU, recorded lectures | All seven labs, from x86-64 assembly and the bomb and attack labs to a cache simulator, a Unix shell, malloc, and a concurrent web proxy |
+| C# and Unity tutorials | Tang Laoshi on Bilibili, Code Monkey's Kitchen Chaos on YouTube | Object-oriented C#, events and ScriptableObjects, and online co-op with Netcode for GameObjects |
+
+**Machine learning**
+
+| Course | Where and when | What it covered |
+| --- | --- | --- |
+| Introductory AI course | Shanghai Ocean University | My first course in Python |
+| Machine Learning | Andrew Ng, on YouTube | Programming exercises in MATLAB, ending with a collaborative filtering recommender |
+| Machine Learning Specialization | University of Washington, Coursera, 2026 | Regression, classification, and clustering and retrieval, from the lasso and logistic regression to EM, KD-trees and LSH |
+| CS224N Natural Language Processing with Deep Learning | Stanford | Word vectors, word2vec gradients written in NumPy, and a neural dependency parser |
+| CS336 Language Modeling from Scratch | Stanford | A BPE tokenizer, a Transformer and AdamW from scratch, FlashAttention-2 in Triton, and Rotary Position Embedding |
