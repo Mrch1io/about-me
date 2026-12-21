@@ -1,5 +1,7 @@
 Hi, I'm Zicheng. I come from a business background and am teaching myself computer science. I build tools for people that technology tends to leave out, and I test ideas until I can trust them.
 
+[Personal website](https://mrch1io.github.io/)
+
 Three results I would point to first:
 
 - **A learning-rate confound in a published comparison.** In a small-scale variant of Low-Rank Attention Residuals, lowering only the full-dimensional query learning rate to ¼ removed about 86% of the low-dimensional routing advantage, with the same sign on all 6 paired seeds. [Study](https://github.com/Mrch1io/attnres-query-lr#what-i-found)
