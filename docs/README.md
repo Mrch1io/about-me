@@ -1,4 +1,4 @@
-Hi, I'm Zicheng. I come from a business background and am teaching myself computer science. I build tools for people that technology tends to leave out, and I test ideas until I can trust them.
+Hi, I'm Zicheng. I studied business and am teaching myself computer science. I like building useful tools and testing ideas through experiments.
 
 [Personal website](https://mrch1io.github.io/)
 
