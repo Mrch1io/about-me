@@ -2,11 +2,11 @@ Hi, I'm Zicheng. I studied business and am teaching myself computer science. I l
 
 [Personal website](https://mrch1io.github.io/) · [Study notes](https://mrch1io.github.io/blog/) · [Resources](https://mrch1io.github.io/resources/) · [CV](https://mrch1io.github.io/Zicheng_Weng_CV.pdf)
 
-Three results I would point to first:
+A few experiments I would point to first:
 
-- **A learning-rate confound in a published comparison.** In a small-scale variant of Low-Rank Attention Residuals, lowering only the full-dimensional query learning rate to ¼ removed about 86% of the low-dimensional routing advantage, with the same sign on all 6 paired seeds. [Study](https://github.com/Mrch1io/attnres-query-lr#what-i-found)
-- **A data fix that flipped my own primary result.** After I fixed blank lines in 78 public example inputs, ExecExit's pre-registered stopping rule went from nominally passing its non-inferiority test to failing it. That failed result is the one I report. [Two turning points](https://github.com/Mrch1io/execexit#two-moments-that-changed-my-conclusions)
-- **A feature I dropped after testing it on a new manga.** Flagging likely mistranslations by disagreement between translation systems looked promising in a pilot, but on a work I had not touched before it ranked errors worse than chance (AUROC 0.34), so I left it out. [Experiment](https://github.com/Mrch1io/learn-english-with-manga#3-can-likely-mistranslated-bubbles-be-flagged-in-advance)
+- A recent paper reported that shrinking the routing dimension in Attention Residuals improves language models. When I tested a small-scale version, lowering only the full-width query learning rate to ¼ closed about 86% of the gap, and the effect held across all 6 paired seeds. [Study](https://github.com/Mrch1io/attnres-query-lr#what-i-found)
+- In ExecExit, I tested whether a coding model can stop thinking early once its draft passes the public examples. After I fixed blank lines in 78 public test inputs, my main stopping rule flipped from passing its accuracy check to failing it, and I kept the failed result as the final one. [Two turning points](https://github.com/Mrch1io/execexit#two-moments-that-changed-my-conclusions)
+- In my manga translator, I tried flagging likely mistranslations whenever two translation systems disagreed. It looked promising in a pilot, but on a new manga it did worse than random guessing (AUROC 0.34), so I cut the feature. [Experiment](https://github.com/Mrch1io/learn-english-with-manga#3-can-likely-mistranslated-bubbles-be-flagged-in-advance)
 
 What I'm working on right now:
 
